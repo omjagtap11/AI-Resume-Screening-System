@@ -267,7 +267,7 @@ https://ai-resume-screening-system-url.streamlit.app/
 
 ## 👨‍💻 Author
 
-**Ashish Jadhav (AJ)**
+**Om Jagtap(AJ)**
 
 ---
 
